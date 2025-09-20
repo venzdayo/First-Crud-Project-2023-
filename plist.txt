@@ -1,0 +1,7 @@
+Sword 400 20
+Bow 450 15
+Dagger 200 25
+Staff 600 15
+Knuckles 350 15
+Battle_Axe 500 10
+Scythe 700 5
